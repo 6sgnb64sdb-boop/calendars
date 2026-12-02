@@ -271,7 +271,92 @@ def confirmed_internationals():
             start=event["start"], end=event["end"], location=event.get("location", ""),
             description=event.get("description", ""))
 
+
+def biathlon():
+    base = "https://biathlonresults.com/modules/sportapi/api/"
+    year = TODAY.year if TODAY.month >= 7 else TODAY.year - 1
+    season = f"{year % 100:02d}{(year + 1) % 100:02d}"
+    stages = fetch(base + "Events?SeasonId=" + season + "&Level=0")
+    if not isinstance(stages, list) or not stages:
+        raise ValueError("Unexpected or empty IBU event feed")
+    for stage in stages:
+        eid = stage["EventId"]
+        if not any(x in eid for x in ("SWRLCP", "SWCH")):
+            continue
+        first = dt.date.fromisoformat(stage["StartDate"][:10])
+        last = dt.date.fromisoformat(stage["EndDate"][:10])
+        if last < TODAY.date() or first > TODAY.date() + dt.timedelta(days=14):
+            continue
+        races = fetch(base + "Competitions?EventId=" + eid)
+        if not isinstance(races, list) or not races:
+            raise ValueError("Unexpected or empty IBU race feed")
+        for race in races:
+            if race.get("catId") not in ("SM", "SW", "MX"):
+                continue
+            if "cancel" in str(race.get("ScheduleStatus", "")).lower():
+                continue
+            start = race.get("StartTime")
+            if not start:
+                continue
+            label = "World Championships" if "SWCH" in eid else "World Cup"
+            add("ibu-" + race["RaceId"], "Biathlon " + label + ": " + race["Description"],
+                start, 1.5, "Source: https://www.biathlonworld.com/ | Australian viewing: check Eurovision Sport / IBU; availability unconfirmed. Duration estimated.",
+                stage.get("Organizer", ""), window_days=14)
+
+
+def cross_country(category, label):
+    import re
+    from zoneinfo import ZoneInfo
+    year = TODAY.year + (TODAY.month >= 7)
+    url = ("https://www.fis-ski.com/DB/services/public/icalendar-feed-fis-events.html?"
+           + urllib.parse.urlencode(dict(seasoncode=year, sectorcode="CC", categorycode=category)))
+    request = urllib.request.Request(url, headers={"User-Agent": "SandySportsCalendar/1.0"})
+    with urllib.request.urlopen(request, timeout=25) as response:
+        raw = response.read().decode("utf-8-sig")
+    raw = re.sub(r"\r?\n[ \t]", "", raw)
+    if "BEGIN:VCALENDAR" not in raw or "END:VCALENDAR" not in raw:
+        raise ValueError("Invalid FIS calendar response")
+    def date_value(key, val):
+        if re.fullmatch(r"\d{8}", val):
+            return dt.datetime.strptime(val, "%Y%m%d").date()
+        if val.endswith("Z"):
+            return dt.datetime.strptime(val, "%Y%m%dT%H%M%SZ").replace(tzinfo=dt.timezone.utc)
+        zone = re.search(r"(?:^|;)TZID=([^;]+)", key)
+        if zone:
+            return dt.datetime.strptime(val, "%Y%m%dT%H%M%S").replace(tzinfo=ZoneInfo(zone.group(1).strip('"')))
+        return dt.datetime.strptime(val, "%Y%m%dT%H%M%S").date()
+    for block in raw.split("BEGIN:VEVENT")[1:]:
+        props = {}
+        for line in block.split("END:VEVENT")[0].splitlines():
+            if ":" in line:
+                key, val = line.split(":", 1)
+                props[key.split(";")[0]] = (key, val)
+        if not all(k in props for k in ("UID", "SUMMARY", "DTSTART")):
+            continue
+        if props.get("STATUS", ("", ""))[1].upper() == "CANCELLED":
+            continue
+        title = props["SUMMARY"][1].replace("\\,", ",").replace("\\;", ";")
+        start = date_value(*props["DTSTART"])
+        end = date_value(*props["DTEND"]) if "DTEND" in props else None
+        uid = "fis-cc-" + category + "-" + __import__("hashlib").sha256(props["UID"][1].encode()).hexdigest()[:24]
+        desc = "Source: https://www.fis-ski.com/ | Australian broadcaster unconfirmed."
+        location = props.get("LOCATION", ("", ""))[1].replace("\\,", ",")
+        title = "Cross-country skiing " + label + ": " + title
+        if isinstance(start, dt.datetime):
+            duration = (end - start).total_seconds() / 3600 if isinstance(end, dt.datetime) and end > start else 2
+            add(uid, title, start.isoformat(), duration, desc, location, window_days=14)
+        else:
+            end = end if type(end) is dt.date and end > start else start + dt.timedelta(days=1)
+            if end > TODAY.date() and start <= TODAY.date() + dt.timedelta(days=14):
+                EVENTS[uid] = dict(uid=uid, title=title, start=start.isoformat(),
+                    end=end.isoformat(), location=location,
+                    description=desc + " Date only; individual race times not supplied by feed.")
+
+
 def main():
+    source("IBU biathlon", biathlon)
+    source("FIS cross-country World Cup", lambda: cross_country("WC", "World Cup"))
+    source("FIS cross-country World Championships", lambda: cross_country("WSC", "World Championships"))
     source("NHL Pittsburgh", nhl)
     source("MLB Cleveland", mlb)
     source("Hawthorn AFL/AFLW", hawthorn)
