@@ -1,6 +1,150 @@
 {
   "events": [
     {
+      "uid": "fis-cc-WC-92b307f1e3c6ac2ece2614f4",
+      "title": "Cross-country skiing World Cup: Trondheim (NOR) - Cross-Country World Cup 1.4km Sprint Qualification Free",
+      "start": "2026-12-05T09:15:00+00:00",
+      "end": "2026-12-05T13:15:00+00:00",
+      "description": "Source: https://www.fis-ski.com/ | Australian broadcaster unconfirmed.",
+      "location": "Trondheim"
+    },
+    {
+      "uid": "fis-cc-WC-5f1d35e40dada36ba233a6ce",
+      "title": "Cross-country skiing World Cup: Trondheim (NOR) - Cross-Country World Cup 20km Skiathlon Classic/Free",
+      "start": "2026-12-06T09:30:00+00:00",
+      "end": "2026-12-06T13:30:00+00:00",
+      "description": "Source: https://www.fis-ski.com/ | Australian broadcaster unconfirmed.",
+      "location": "Trondheim"
+    },
+    {
+      "uid": "fis-cc-WC-d7f29caa3667ef38e9b04bdd",
+      "title": "Cross-country skiing World Cup: Trondheim (NOR) - Cross-Country World Cup 20km Skiathlon Classic/Free",
+      "start": "2026-12-06T11:30:00+00:00",
+      "end": "2026-12-06T15:30:00+00:00",
+      "description": "Source: https://www.fis-ski.com/ | Australian broadcaster unconfirmed.",
+      "location": "Trondheim"
+    },
+    {
+      "uid": "fis-cc-WC-02ab234536624645b97cd3fb",
+      "title": "Cross-country skiing World Cup: Trondheim (NOR) - Cross-Country World Cup 1.4km Sprint Final Free",
+      "start": "2026-12-05T11:45:00+00:00",
+      "end": "2026-12-05T15:45:00+00:00",
+      "description": "Source: https://www.fis-ski.com/ | Australian broadcaster unconfirmed.",
+      "location": "Trondheim"
+    },
+    {
+      "uid": "fis-cc-WC-7e9cf796dc33ad09b59d0ec9",
+      "title": "Cross-country skiing World Cup: Trondheim (NOR) - Cross-Country World Cup 1.4km Sprint Final Free",
+      "start": "2026-12-05T11:45:00+00:00",
+      "end": "2026-12-05T15:45:00+00:00",
+      "description": "Source: https://www.fis-ski.com/ | Australian broadcaster unconfirmed.",
+      "location": "Trondheim"
+    },
+    {
+      "uid": "fis-cc-WC-7ae4cac1d353a8341b4230c0",
+      "title": "Cross-country skiing World Cup: Trondheim (NOR) - Cross-Country World Cup 1.4km Sprint Qualification Free",
+      "start": "2026-12-05T09:15:00+00:00",
+      "end": "2026-12-05T13:15:00+00:00",
+      "description": "Source: https://www.fis-ski.com/ | Australian broadcaster unconfirmed.",
+      "location": "Trondheim"
+    },
+    {
+      "uid": "fis-cc-WC-ebfe8710ea5c7419c07fc2a5",
+      "title": "Cross-country skiing World Cup: Trondheim (NOR) - Cross-Country World Cup 10km Interval Start Classic",
+      "start": "2026-12-04T11:15:00+00:00",
+      "end": "2026-12-04T15:15:00+00:00",
+      "description": "Source: https://www.fis-ski.com/ | Australian broadcaster unconfirmed.",
+      "location": "Trondheim"
+    },
+    {
+      "uid": "fis-cc-WC-5ecab19d078cf31422950825",
+      "title": "Cross-country skiing World Cup: Trondheim (NOR) - Cross-Country World Cup 10km Interval Start Classic",
+      "start": "2026-12-04T08:30:00+00:00",
+      "end": "2026-12-04T12:30:00+00:00",
+      "description": "Source: https://www.fis-ski.com/ | Australian broadcaster unconfirmed.",
+      "location": "Trondheim"
+    },
+    {
+      "uid": "fis-cc-WC-f58d95dc178f5a65f23ce178",
+      "title": "Cross-country skiing World Cup: Davos (SUI) - Cross-Country World Cup 1.4km Team Sprint Qualification Free",
+      "start": "2026-12-11T15:00:00+00:00",
+      "end": "2026-12-11T19:00:00+00:00",
+      "description": "Source: https://www.fis-ski.com/ | Australian broadcaster unconfirmed.",
+      "location": "Davos"
+    },
+    {
+      "uid": "fis-cc-WC-aee59930d2aba8b51d1266ac",
+      "title": "Cross-country skiing World Cup: Davos (SUI) - Cross-Country World Cup 1.4km Team Sprint Free",
+      "start": "2026-12-11T17:00:00+00:00",
+      "end": "2026-12-11T21:00:00+00:00",
+      "description": "Source: https://www.fis-ski.com/ | Australian broadcaster unconfirmed.",
+      "location": "Davos"
+    },
+    {
+      "uid": "fis-cc-WC-25b201d7837ac05eb3dc18e7",
+      "title": "Cross-country skiing World Cup: Davos (SUI) - Cross-Country World Cup 1.4km Team Sprint Free",
+      "start": "2026-12-11T17:00:00+00:00",
+      "end": "2026-12-11T21:00:00+00:00",
+      "description": "Source: https://www.fis-ski.com/ | Australian broadcaster unconfirmed.",
+      "location": "Davos"
+    },
+    {
+      "uid": "fis-cc-WC-3454b9311c0dbd03c0429631",
+      "title": "Cross-country skiing World Cup: Davos (SUI) - Cross-Country World Cup 1.4km Team Sprint Qualification Free",
+      "start": "2026-12-11T15:00:00+00:00",
+      "end": "2026-12-11T19:00:00+00:00",
+      "description": "Source: https://www.fis-ski.com/ | Australian broadcaster unconfirmed.",
+      "location": "Davos"
+    },
+    {
+      "uid": "fis-cc-WC-4505d978efe547d0a8dd51c5",
+      "title": "Cross-country skiing World Cup: Davos (SUI) - Cross-Country World Cup 1.2km Sprint Final Free",
+      "start": "2026-12-12T16:00:00+00:00",
+      "end": "2026-12-12T20:00:00+00:00",
+      "description": "Source: https://www.fis-ski.com/ | Australian broadcaster unconfirmed.",
+      "location": "Davos"
+    },
+    {
+      "uid": "fis-cc-WC-b36ef4ee2f34b73ad77063e9",
+      "title": "Cross-country skiing World Cup: Davos (SUI) - Cross-Country World Cup 1.2km Sprint Final Free",
+      "start": "2026-12-12T16:00:00+00:00",
+      "end": "2026-12-12T20:00:00+00:00",
+      "description": "Source: https://www.fis-ski.com/ | Australian broadcaster unconfirmed.",
+      "location": "Davos"
+    },
+    {
+      "uid": "fis-cc-WC-0bc092b8e130ec71267c6fa3",
+      "title": "Cross-country skiing World Cup: Davos (SUI) - Cross-Country World Cup 5km Heat Mass Start Free",
+      "start": "2026-12-13T13:00:00+00:00",
+      "end": "2026-12-13T17:00:00+00:00",
+      "description": "Source: https://www.fis-ski.com/ | Australian broadcaster unconfirmed.",
+      "location": "Davos"
+    },
+    {
+      "uid": "fis-cc-WC-0c84107e701c2fec00a24830",
+      "title": "Cross-country skiing World Cup: Davos (SUI) - Cross-Country World Cup 5km Heat Mass Start Free",
+      "start": "2026-12-13T10:00:00+00:00",
+      "end": "2026-12-13T14:00:00+00:00",
+      "description": "Source: https://www.fis-ski.com/ | Australian broadcaster unconfirmed.",
+      "location": "Davos"
+    },
+    {
+      "uid": "fis-cc-WC-7e21442384fedefbc75472ec",
+      "title": "Cross-country skiing World Cup: Davos (SUI) - Cross-Country World Cup 1.2km Sprint Qualification Free",
+      "start": "2026-12-12T13:30:00+00:00",
+      "end": "2026-12-12T17:30:00+00:00",
+      "description": "Source: https://www.fis-ski.com/ | Australian broadcaster unconfirmed.",
+      "location": "Davos"
+    },
+    {
+      "uid": "fis-cc-WC-7db4e035e8f531abdd38e48e",
+      "title": "Cross-country skiing World Cup: Davos (SUI) - Cross-Country World Cup 1.2km Sprint Qualification Free",
+      "start": "2026-12-12T13:30:00+00:00",
+      "end": "2026-12-12T17:30:00+00:00",
+      "description": "Source: https://www.fis-ski.com/ | Australian broadcaster unconfirmed.",
+      "location": "Davos"
+    },
+    {
       "uid": "nhl-2026020446",
       "title": "NHL: PIT @ STL",
       "start": "2026-12-03T01:00:00+00:00",
@@ -129,22 +273,6 @@
       "description": "Multi-day endurance ultramarathon; all-day event covering published race/event window. Follow official organiser for live tracking and streaming; no scores or results. Source: https://www.thespinerace.com/race/montane-winter-spine/montane-winter-spine-spine/"
     },
     {
-      "uid": "soccer-eng.1-401879218",
-      "title": "Premier League: Manchester City v Leeds United",
-      "start": "2026-12-02T19:30:00+00:00",
-      "end": "2026-12-02T22:00:00+00:00",
-      "description": "Australia viewing: Stan Sport",
-      "location": ""
-    },
-    {
-      "uid": "soccer-eng.1-401879217",
-      "title": "Premier League: Newcastle United v Manchester United",
-      "start": "2026-12-02T20:15:00+00:00",
-      "end": "2026-12-02T22:45:00+00:00",
-      "description": "Australia viewing: Stan Sport",
-      "location": ""
-    },
-    {
       "uid": "soccer-eng.1-401879211",
       "title": "Premier League: Leeds United v Ipswich Town",
       "start": "2026-12-05T15:00:00+00:00",
@@ -185,22 +313,6 @@
       "location": ""
     },
     {
-      "uid": "soccer-usa.1-401933736",
-      "title": "MLS: Nashville SC v FC Cincinnati",
-      "start": "2026-12-03T01:00:00+00:00",
-      "end": "2026-12-03T03:30:00+00:00",
-      "description": "Australia viewing: Australian broadcaster to be confirmed",
-      "location": ""
-    },
-    {
-      "uid": "soccer-fifa.friendly-401930339",
-      "title": "International Friendlies: England v Ukraine",
-      "start": "2026-12-05T17:30:00+00:00",
-      "end": "2026-12-05T20:00:00+00:00",
-      "description": "Australia viewing: Australian broadcaster to be confirmed",
-      "location": ""
-    },
-    {
       "uid": "soccer-afc.asian.cup-401872242",
       "title": "AFC Asian Cup: Australia v Singapore",
       "start": "2027-01-09T10:30:00+00:00",
@@ -217,8 +329,10 @@
       "location": ""
     }
   ],
-  "generated_at": "2026-12-02T16:48:05.462586+00:00",
+  "generated_at": "2026-12-02T22:21:15.242990+00:00",
   "coverage": {
+    "FIS cross-country World Cup": 18,
+    "FIS cross-country World Championships": 0,
     "NHL Pittsburgh": 13,
     "MLB Cleveland": 0,
     "Hawthorn AFL/AFLW": 0,
@@ -236,13 +350,13 @@
       "added": 0
     },
     "Men road calendar": 0,
-    "Football eng.1": 6,
+    "Football eng.1": 4,
     "Football eng.fa": 0,
     "Football eng.league_cup": 0,
     "Football uefa.champions": 1,
     "Football uefa.europa": 0,
     "Football uefa.europa.conf": 0,
-    "Football usa.1": 1,
+    "Football usa.1": 0,
     "Football usa.open": 0,
     "Football concacaf.champions": 0,
     "Football concacaf.leagues.cup": 0,
@@ -251,7 +365,7 @@
     "Football uefa.euroq": 0,
     "Football fifa.worldq.uefa": 0,
     "Football fifa.worldq.afc": 0,
-    "Football fifa.friendly": 1,
+    "Football fifa.friendly": 0,
     "Football fifa.world": 0,
     "Football afc.asian.cup": 2
   }
