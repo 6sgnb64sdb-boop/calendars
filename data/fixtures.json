@@ -1,6 +1,102 @@
 {
   "events": [
     {
+      "uid": "ibu-cal-337bae6983526710982db6b1",
+      "title": "Biathlon World Cup: Biathlon Hochfilzen: Women 7.5km Sprint",
+      "start": "2026-12-04T10:25:00+00:00",
+      "end": "2026-12-04T11:55:00+00:00",
+      "description": "Source: https://biathlonpredictor.eu/calendar/ (third-party schedule). Australian viewing unconfirmed. Duration estimated.",
+      "location": "Hochfilzen"
+    },
+    {
+      "uid": "ibu-cal-e5378ef6a39e3cf32caf33e5",
+      "title": "Biathlon World Cup: Biathlon Hochfilzen: Men 10km Sprint",
+      "start": "2026-12-04T13:15:00+00:00",
+      "end": "2026-12-04T14:45:00+00:00",
+      "description": "Source: https://biathlonpredictor.eu/calendar/ (third-party schedule). Australian viewing unconfirmed. Duration estimated.",
+      "location": "Hochfilzen"
+    },
+    {
+      "uid": "ibu-cal-d9113bdcc21b17df774df0be",
+      "title": "Biathlon World Cup: Biathlon Hochfilzen: Women 10km Pursuit",
+      "start": "2026-12-05T11:15:00+00:00",
+      "end": "2026-12-05T12:45:00+00:00",
+      "description": "Source: https://biathlonpredictor.eu/calendar/ (third-party schedule). Australian viewing unconfirmed. Duration estimated.",
+      "location": "Hochfilzen"
+    },
+    {
+      "uid": "ibu-cal-d0bac66af841795ad895212a",
+      "title": "Biathlon World Cup: Biathlon Hochfilzen: Men 12.5km Pursuit",
+      "start": "2026-12-05T13:30:00+00:00",
+      "end": "2026-12-05T15:00:00+00:00",
+      "description": "Source: https://biathlonpredictor.eu/calendar/ (third-party schedule). Australian viewing unconfirmed. Duration estimated.",
+      "location": "Hochfilzen"
+    },
+    {
+      "uid": "ibu-cal-a316b74130b5e2c731cddb13",
+      "title": "Biathlon World Cup: Biathlon Hochfilzen: Women 4x6km Relay",
+      "start": "2026-12-06T10:30:00+00:00",
+      "end": "2026-12-06T12:00:00+00:00",
+      "description": "Source: https://biathlonpredictor.eu/calendar/ (third-party schedule). Australian viewing unconfirmed. Duration estimated.",
+      "location": "Hochfilzen"
+    },
+    {
+      "uid": "ibu-cal-da82eeb4ce8f857d151a26c4",
+      "title": "Biathlon World Cup: Biathlon Hochfilzen: Men 4x7.5km Relay",
+      "start": "2026-12-06T13:15:00+00:00",
+      "end": "2026-12-06T14:45:00+00:00",
+      "description": "Source: https://biathlonpredictor.eu/calendar/ (third-party schedule). Australian viewing unconfirmed. Duration estimated.",
+      "location": "Hochfilzen"
+    },
+    {
+      "uid": "ibu-cal-5cd8310bdd7b70b00cb84aec",
+      "title": "Biathlon World Cup: Biathlon Le Grand-Bornand: Women 7.5km Sprint",
+      "start": "2026-12-10T13:15:00+00:00",
+      "end": "2026-12-10T14:45:00+00:00",
+      "description": "Source: https://biathlonpredictor.eu/calendar/ (third-party schedule). Australian viewing unconfirmed. Duration estimated.",
+      "location": "Le Grand-Bornand"
+    },
+    {
+      "uid": "ibu-cal-99d3595f3e4bf4111c5ffc89",
+      "title": "Biathlon World Cup: Biathlon Le Grand-Bornand: Men 10km Sprint",
+      "start": "2026-12-11T13:15:00+00:00",
+      "end": "2026-12-11T14:45:00+00:00",
+      "description": "Source: https://biathlonpredictor.eu/calendar/ (third-party schedule). Australian viewing unconfirmed. Duration estimated.",
+      "location": "Le Grand-Bornand"
+    },
+    {
+      "uid": "ibu-cal-847803afb3dcd30a7ce23eb2",
+      "title": "Biathlon World Cup: Biathlon Le Grand-Bornand: Women 10km Pursuit",
+      "start": "2026-12-12T11:15:00+00:00",
+      "end": "2026-12-12T12:45:00+00:00",
+      "description": "Source: https://biathlonpredictor.eu/calendar/ (third-party schedule). Australian viewing unconfirmed. Duration estimated.",
+      "location": "Le Grand-Bornand"
+    },
+    {
+      "uid": "ibu-cal-6fd8cddc87825de43ad18d77",
+      "title": "Biathlon World Cup: Biathlon Le Grand-Bornand: Men 12.5km Pursuit",
+      "start": "2026-12-12T13:45:00+00:00",
+      "end": "2026-12-12T15:15:00+00:00",
+      "description": "Source: https://biathlonpredictor.eu/calendar/ (third-party schedule). Australian viewing unconfirmed. Duration estimated.",
+      "location": "Le Grand-Bornand"
+    },
+    {
+      "uid": "ibu-cal-784956905d12766a2308c9df",
+      "title": "Biathlon World Cup: Biathlon Le Grand-Bornand: Women 12.5km Mass Start",
+      "start": "2026-12-13T11:15:00+00:00",
+      "end": "2026-12-13T12:45:00+00:00",
+      "description": "Source: https://biathlonpredictor.eu/calendar/ (third-party schedule). Australian viewing unconfirmed. Duration estimated.",
+      "location": "Le Grand-Bornand"
+    },
+    {
+      "uid": "ibu-cal-f76443c14e84d5ec7a064e1b",
+      "title": "Biathlon World Cup: Biathlon Le Grand-Bornand: Men 15km Mass Start",
+      "start": "2026-12-13T13:45:00+00:00",
+      "end": "2026-12-13T15:15:00+00:00",
+      "description": "Source: https://biathlonpredictor.eu/calendar/ (third-party schedule). Australian viewing unconfirmed. Duration estimated.",
+      "location": "Le Grand-Bornand"
+    },
+    {
       "uid": "fis-cc-WC-92b307f1e3c6ac2ece2614f4",
       "title": "Cross-country skiing World Cup: Trondheim (NOR) - Cross-Country World Cup 1.4km Sprint Qualification Free",
       "start": "2026-12-05T09:15:00+00:00",
@@ -329,8 +425,9 @@
       "location": ""
     }
   ],
-  "generated_at": "2026-12-02T22:21:15.242990+00:00",
+  "generated_at": "2026-12-02T22:26:57.130799+00:00",
   "coverage": {
+    "IBU biathlon": 12,
     "FIS cross-country World Cup": 18,
     "FIS cross-country World Championships": 0,
     "NHL Pittsburgh": 13,
