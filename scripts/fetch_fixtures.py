@@ -338,6 +338,7 @@ def cross_country(category, label):
         if zone:
             return dt.datetime.strptime(val, "%Y%m%dT%H%M%S").replace(tzinfo=ZoneInfo(zone.group(1).strip('"')))
         return dt.datetime.strptime(val, "%Y%m%dT%H%M%S").date()
+    seen = set()
     for block in raw.split("BEGIN:VEVENT")[1:]:
         props = {}
         for line in block.split("END:VEVENT")[0].splitlines():
@@ -354,7 +355,26 @@ def cross_country(category, label):
         uid = "fis-cc-" + category + "-" + __import__("hashlib").sha256(props["UID"][1].encode()).hexdigest()[:24]
         desc = "Source: https://www.fis-ski.com/ | Australian broadcaster unconfirmed."
         location = props.get("LOCATION", ("", ""))[1].replace("\\,", ",")
-        title = "Cross-country skiing " + label + ": " + title
+        # FIS may omit gender from SUMMARY; inspect explicit metadata only.
+        metadata = " ".join(props.get(k, ("", ""))[1] for k in
+                            ("SUMMARY", "DESCRIPTION", "CATEGORIES", "X-FIS-GENDER"))
+        gender = ""
+        if re.search(r"\b(women|ladies|female|women's)\b", metadata, re.I):
+            gender = "Women"
+        if re.search(r"\b(men|male|men's)\b", metadata, re.I):
+            gender = "Mixed" if gender else "Men"
+        explicit = props.get("X-FIS-GENDER", ("", ""))[1].upper()
+        if explicit in ("W", "L", "F"):
+            gender = "Women"
+        elif explicit == "M":
+            gender = "Men"
+        # Merge only identical source UIDs; different IDs may be separate races.
+        if uid in seen:
+            continue
+        seen.add(uid)
+        if not gender:
+            desc += " Gender not identified in FIS metadata; separate source race ID retained."
+        title = "Cross-country skiing " + label + ": " + (gender + " - " if gender else "") + title
         if isinstance(start, dt.datetime):
             duration = (end - start).total_seconds() / 3600 if isinstance(end, dt.datetime) and end > start else 2
             add(uid, title, start.isoformat(), duration, desc, location, window_days=14)
