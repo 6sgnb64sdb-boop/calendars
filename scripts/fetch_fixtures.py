@@ -273,35 +273,48 @@ def confirmed_internationals():
 
 
 def biathlon():
-    base = "https://biathlonresults.com/modules/sportapi/api/"
-    year = TODAY.year if TODAY.month >= 7 else TODAY.year - 1
-    season = f"{year % 100:02d}{(year + 1) % 100:02d}"
-    stages = fetch(base + "Events?SeasonId=" + season + "&Level=0")
-    if not isinstance(stages, list) or not stages:
-        raise ValueError("Unexpected or empty IBU event feed")
-    for stage in stages:
-        eid = stage["EventId"]
-        if not any(x in eid for x in ("SWRLCP", "SWCH")):
+    import re
+    import hashlib
+    from zoneinfo import ZoneInfo
+    url = "https://biathlonpredictor.eu/kalender.ics"
+    request = urllib.request.Request(url, headers={"User-Agent": "SandySportsCalendar/1.0"})
+    with urllib.request.urlopen(request, timeout=25) as response:
+        raw = response.read().decode("utf-8-sig")
+    raw = re.sub(r"\r?\n[ \t]", "", raw)
+    if "BEGIN:VCALENDAR" not in raw or "BEGIN:VEVENT" not in raw:
+        raise ValueError("Invalid biathlon subscription calendar")
+    for block in raw.split("BEGIN:VEVENT")[1:]:
+        props = {}
+        for line in block.split("END:VEVENT")[0].splitlines():
+            if ":" in line:
+                key, val = line.split(":", 1)
+                props[key.split(";")[0]] = (key, val)
+        if not all(k in props for k in ("UID", "SUMMARY", "DTSTART")):
             continue
-        first = dt.date.fromisoformat(stage["StartDate"][:10])
-        last = dt.date.fromisoformat(stage["EndDate"][:10])
-        if last < TODAY.date() or first > TODAY.date() + dt.timedelta(days=14):
+        if props.get("STATUS", ("", ""))[1].upper() == "CANCELLED":
             continue
-        races = fetch(base + "Competitions?EventId=" + eid)
-        if not isinstance(races, list) or not races:
-            raise ValueError("Unexpected or empty IBU race feed")
-        for race in races:
-            if race.get("catId") not in ("SM", "SW", "MX"):
+        title = props["SUMMARY"][1].replace("\\,", ",").replace("\\;", ";")
+        low = title.casefold()
+        if any(x in low for x in ("junior", "ibu cup", "european championship", "youth", "olympic")):
+            continue
+        if not any(x in low for x in ("sprint", "pursuit", "individual", "relay", "mass start", "staffel", "verfolgung", "einzel", "massenstart")):
+            continue
+        key, val = props["DTSTART"]
+        if val.endswith("Z"):
+            start = dt.datetime.strptime(val, "%Y%m%dT%H%M%SZ").replace(tzinfo=dt.timezone.utc)
+        else:
+            zone = re.search(r"(?:^|;)TZID=([^;]+)", key)
+            if not zone:
                 continue
-            if "cancel" in str(race.get("ScheduleStatus", "")).lower():
-                continue
-            start = race.get("StartTime")
-            if not start:
-                continue
-            label = "World Championships" if "SWCH" in eid else "World Cup"
-            add("ibu-" + race["RaceId"], "Biathlon " + label + ": " + race["Description"],
-                start, 1.5, "Source: https://www.biathlonworld.com/ | Australian viewing: check Eurovision Sport / IBU; availability unconfirmed. Duration estimated.",
-                stage.get("Organizer", ""), window_days=14)
+            start = dt.datetime.strptime(val, "%Y%m%dT%H%M%S").replace(tzinfo=ZoneInfo(zone.group(1).strip('"')))
+        # The official 2027 senior championship is in Otepaa, Estonia.
+        championship = any(x in low for x in ("world championship", "weltmeisterschaft", "otep", "otepä"))
+        label = "World Championships" if championship else "World Cup"
+        uid = "ibu-cal-" + hashlib.sha256(props["UID"][1].encode()).hexdigest()[:24]
+        add(uid, "Biathlon " + label + ": " + title, start.isoformat(), 1.5,
+            "Source: https://biathlonpredictor.eu/calendar/ (third-party schedule). Australian viewing unconfirmed. Duration estimated.",
+            props.get("LOCATION", ("", ""))[1].replace("\\,", ","), window_days=14)
+
 
 
 def cross_country(category, label):
