@@ -97,6 +97,14 @@
       "location": ""
     },
     {
+      "uid": "nhl-2026020642",
+      "title": "NHL: PIT @ OTT",
+      "start": "2026-12-31T19:00:00+00:00",
+      "end": "2026-12-31T22:00:00+00:00",
+      "description": "Pittsburgh Penguins. Australia: check ESPN via Disney+, Kayo/Foxtel and NHL coverage.",
+      "location": ""
+    },
+    {
       "uid": "uci-esports-worlds-2026-elite",
       "title": "UCI Cycling Esports World Championships \u2013 Men and Women Elite",
       "start": "2026-12-05",
@@ -209,9 +217,9 @@
       "location": ""
     }
   ],
-  "generated_at": "2026-12-01T09:56:13.518885+00:00",
+  "generated_at": "2026-12-02T16:48:05.462586+00:00",
   "coverage": {
-    "NHL Pittsburgh": 12,
+    "NHL Pittsburgh": 13,
     "MLB Cleveland": 0,
     "Hawthorn AFL/AFLW": 0,
     "UCI cycling championships": 2,
