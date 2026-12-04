@@ -1,14 +1,6 @@
 {
   "events": [
     {
-      "uid": "ibu-cal-337bae6983526710982db6b1",
-      "title": "Biathlon World Cup: Biathlon Hochfilzen: Women 7.5km Sprint",
-      "start": "2026-12-04T10:25:00+00:00",
-      "end": "2026-12-04T11:55:00+00:00",
-      "description": "Source: https://biathlonpredictor.eu/calendar/ (third-party schedule). Australian viewing unconfirmed. Duration estimated.",
-      "location": "Hochfilzen"
-    },
-    {
       "uid": "ibu-cal-e5378ef6a39e3cf32caf33e5",
       "title": "Biathlon World Cup: Biathlon Hochfilzen: Men 10km Sprint",
       "start": "2026-12-04T13:15:00+00:00",
@@ -149,14 +141,6 @@
       "title": "Cross-country skiing World Cup: Men - Trondheim (NOR) - Cross-Country World Cup 10km Interval Start Classic",
       "start": "2026-12-04T11:15:00+00:00",
       "end": "2026-12-04T15:15:00+00:00",
-      "description": "Source: https://www.fis-ski.com/ | Australian broadcaster unconfirmed.",
-      "location": "Trondheim"
-    },
-    {
-      "uid": "fis-cc-WC-5ecab19d078cf31422950825",
-      "title": "Cross-country skiing World Cup: Women - Trondheim (NOR) - Cross-Country World Cup 10km Interval Start Classic",
-      "start": "2026-12-04T08:30:00+00:00",
-      "end": "2026-12-04T12:30:00+00:00",
       "description": "Source: https://www.fis-ski.com/ | Australian broadcaster unconfirmed.",
       "location": "Trondheim"
     },
@@ -425,10 +409,10 @@
       "location": ""
     }
   ],
-  "generated_at": "2026-12-03T21:00:11.566141+00:00",
+  "generated_at": "2026-12-04T10:39:27.772893+00:00",
   "coverage": {
-    "IBU biathlon": 12,
-    "FIS cross-country World Cup": 18,
+    "IBU biathlon": 11,
+    "FIS cross-country World Cup": 17,
     "FIS cross-country World Championships": 0,
     "NHL Pittsburgh": 13,
     "MLB Cleveland": 0,
