@@ -1,14 +1,6 @@
 {
   "events": [
     {
-      "uid": "ibu-cal-e5378ef6a39e3cf32caf33e5",
-      "title": "Biathlon World Cup: Biathlon Hochfilzen: Men 10km Sprint",
-      "start": "2026-12-04T13:15:00+00:00",
-      "end": "2026-12-04T14:45:00+00:00",
-      "description": "Source: https://biathlonpredictor.eu/calendar/ (third-party schedule). Australian viewing unconfirmed. Duration estimated.",
-      "location": "Hochfilzen"
-    },
-    {
       "uid": "ibu-cal-d9113bdcc21b17df774df0be",
       "title": "Biathlon World Cup: Biathlon Hochfilzen: Women 10km Pursuit",
       "start": "2026-12-05T11:15:00+00:00",
@@ -115,8 +107,8 @@
     {
       "uid": "fis-cc-WC-02ab234536624645b97cd3fb",
       "title": "Cross-country skiing World Cup: Men - Trondheim (NOR) - Cross-Country World Cup 1.4km Sprint Final Free",
-      "start": "2026-12-05T11:45:00+00:00",
-      "end": "2026-12-05T15:45:00+00:00",
+      "start": "2026-12-05T12:15:00+00:00",
+      "end": "2026-12-05T16:15:00+00:00",
       "description": "Source: https://www.fis-ski.com/ | Australian broadcaster unconfirmed.",
       "location": "Trondheim"
     },
@@ -131,16 +123,8 @@
     {
       "uid": "fis-cc-WC-7ae4cac1d353a8341b4230c0",
       "title": "Cross-country skiing World Cup: Men - Trondheim (NOR) - Cross-Country World Cup 1.4km Sprint Qualification Free",
-      "start": "2026-12-05T09:15:00+00:00",
-      "end": "2026-12-05T13:15:00+00:00",
-      "description": "Source: https://www.fis-ski.com/ | Australian broadcaster unconfirmed.",
-      "location": "Trondheim"
-    },
-    {
-      "uid": "fis-cc-WC-ebfe8710ea5c7419c07fc2a5",
-      "title": "Cross-country skiing World Cup: Men - Trondheim (NOR) - Cross-Country World Cup 10km Interval Start Classic",
-      "start": "2026-12-04T11:15:00+00:00",
-      "end": "2026-12-04T15:15:00+00:00",
+      "start": "2026-12-05T09:52:00+00:00",
+      "end": "2026-12-05T13:52:00+00:00",
       "description": "Source: https://www.fis-ski.com/ | Australian broadcaster unconfirmed.",
       "location": "Trondheim"
     },
@@ -329,6 +313,14 @@
       "location": ""
     },
     {
+      "uid": "nhl-2026020669",
+      "title": "NHL: EDM @ PIT",
+      "start": "2027-01-03T20:00:00+00:00",
+      "end": "2027-01-03T23:00:00+00:00",
+      "description": "Pittsburgh Penguins. Australia: check ESPN via Disney+, Kayo/Foxtel and NHL coverage.",
+      "location": ""
+    },
+    {
       "uid": "uci-esports-worlds-2026-elite",
       "title": "UCI Cycling Esports World Championships \u2013 Men and Women Elite",
       "start": "2026-12-05",
@@ -409,12 +401,12 @@
       "location": ""
     }
   ],
-  "generated_at": "2026-12-04T10:39:27.772893+00:00",
+  "generated_at": "2026-12-05T02:54:32.447493+00:00",
   "coverage": {
-    "IBU biathlon": 11,
-    "FIS cross-country World Cup": 17,
+    "IBU biathlon": 10,
+    "FIS cross-country World Cup": 16,
     "FIS cross-country World Championships": 0,
-    "NHL Pittsburgh": 13,
+    "NHL Pittsburgh": 14,
     "MLB Cleveland": 0,
     "Hawthorn AFL/AFLW": 0,
     "UCI cycling championships": 2,
