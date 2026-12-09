@@ -129,14 +129,6 @@
       "location": "Davos"
     },
     {
-      "uid": "nhl-2026020489",
-      "title": "NHL: CHI @ PIT",
-      "start": "2026-12-09T00:30:00+00:00",
-      "end": "2026-12-09T03:30:00+00:00",
-      "description": "Pittsburgh Penguins. Australia: check ESPN via Disney+, Kayo/Foxtel and NHL coverage.",
-      "location": ""
-    },
-    {
       "uid": "nhl-2026020503",
       "title": "NHL: PIT @ FLA",
       "start": "2026-12-11T00:00:00+00:00",
@@ -225,6 +217,14 @@
       "location": ""
     },
     {
+      "uid": "nhl-2026020698",
+      "title": "NHL: PIT @ CAR",
+      "start": "2027-01-08T00:00:00+00:00",
+      "end": "2027-01-08T03:00:00+00:00",
+      "description": "Pittsburgh Penguins. Australia: check ESPN via Disney+, Kayo/Foxtel and NHL coverage.",
+      "location": ""
+    },
+    {
       "uid": "uci-esports-worlds-2026-junior-masters",
       "title": "UCI Cycling Esports World Championships \u2013 Junior and Masters",
       "start": "2026-12-12",
@@ -273,14 +273,6 @@
       "location": ""
     },
     {
-      "uid": "soccer-uefa.champions-401915371",
-      "title": "Champions League: Manchester United v RB Leipzig",
-      "start": "2026-12-08T20:00:00+00:00",
-      "end": "2026-12-08T22:30:00+00:00",
-      "description": "Australia viewing: Stan Sport",
-      "location": ""
-    },
-    {
       "uid": "soccer-afc.asian.cup-401872242",
       "title": "AFC Asian Cup: Australia v Singapore",
       "start": "2027-01-09T10:30:00+00:00",
@@ -305,7 +297,7 @@
       "location": ""
     }
   ],
-  "generated_at": "2026-12-08T07:06:55.788765+00:00",
+  "generated_at": "2026-12-09T05:45:59.688682+00:00",
   "coverage": {
     "IBU biathlon": 6,
     "FIS cross-country World Cup": 10,
@@ -330,7 +322,7 @@
     "Football eng.1": 4,
     "Football eng.fa": 0,
     "Football eng.league_cup": 0,
-    "Football uefa.champions": 1,
+    "Football uefa.champions": 0,
     "Football uefa.europa": 0,
     "Football uefa.europa.conf": 0,
     "Football usa.1": 0,
