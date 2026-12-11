@@ -1,14 +1,6 @@
 {
   "events": [
     {
-      "uid": "ibu-cal-5cd8310bdd7b70b00cb84aec",
-      "title": "Biathlon World Cup: Biathlon Le Grand-Bornand: Women 7.5km Sprint",
-      "start": "2026-12-10T13:15:00+00:00",
-      "end": "2026-12-10T14:45:00+00:00",
-      "description": "Source: https://biathlonpredictor.eu/calendar/ (third-party schedule). Australian viewing unconfirmed. Duration estimated.",
-      "location": "Le Grand-Bornand"
-    },
-    {
       "uid": "ibu-cal-99d3595f3e4bf4111c5ffc89",
       "title": "Biathlon World Cup: Biathlon Le Grand-Bornand: Men 10km Sprint",
       "start": "2026-12-11T13:15:00+00:00",
@@ -59,8 +51,8 @@
     {
       "uid": "fis-cc-WC-aee59930d2aba8b51d1266ac",
       "title": "Cross-country skiing World Cup: Men - Davos (SUI) - Cross-Country World Cup 1.4km Team Sprint Free",
-      "start": "2026-12-11T17:00:00+00:00",
-      "end": "2026-12-11T21:00:00+00:00",
+      "start": "2026-12-11T17:30:00+00:00",
+      "end": "2026-12-11T21:30:00+00:00",
       "description": "Source: https://www.fis-ski.com/ | Australian broadcaster unconfirmed.",
       "location": "Davos"
     },
@@ -75,8 +67,8 @@
     {
       "uid": "fis-cc-WC-3454b9311c0dbd03c0429631",
       "title": "Cross-country skiing World Cup: Men - Davos (SUI) - Cross-Country World Cup 1.4km Team Sprint Qualification Free",
-      "start": "2026-12-11T15:00:00+00:00",
-      "end": "2026-12-11T19:00:00+00:00",
+      "start": "2026-12-11T15:30:00+00:00",
+      "end": "2026-12-11T19:30:00+00:00",
       "description": "Source: https://www.fis-ski.com/ | Australian broadcaster unconfirmed.",
       "location": "Davos"
     },
@@ -127,14 +119,6 @@
       "end": "2026-12-12T17:30:00+00:00",
       "description": "Source: https://www.fis-ski.com/ | Australian broadcaster unconfirmed.",
       "location": "Davos"
-    },
-    {
-      "uid": "nhl-2026020503",
-      "title": "NHL: PIT @ FLA",
-      "start": "2026-12-11T00:00:00+00:00",
-      "end": "2026-12-11T03:00:00+00:00",
-      "description": "Pittsburgh Penguins. Australia: check ESPN via Disney+, Kayo/Foxtel and NHL coverage.",
-      "location": ""
     },
     {
       "uid": "nhl-2026020516",
@@ -225,6 +209,14 @@
       "location": ""
     },
     {
+      "uid": "nhl-2026020714",
+      "title": "NHL: PIT @ MTL",
+      "start": "2027-01-10T00:00:00+00:00",
+      "end": "2027-01-10T03:00:00+00:00",
+      "description": "Pittsburgh Penguins. Australia: check ESPN via Disney+, Kayo/Foxtel and NHL coverage.",
+      "location": ""
+    },
+    {
       "uid": "uci-esports-worlds-2026-junior-masters",
       "title": "UCI Cycling Esports World Championships \u2013 Junior and Masters",
       "start": "2026-12-12",
@@ -273,6 +265,22 @@
       "location": ""
     },
     {
+      "uid": "soccer-eng.fa-401938986",
+      "title": "FA Cup: Chelsea v Manchester United",
+      "start": "2027-01-09T15:00:00+00:00",
+      "end": "2027-01-09T17:30:00+00:00",
+      "description": "Australia viewing: Australian broadcaster to be confirmed",
+      "location": ""
+    },
+    {
+      "uid": "soccer-eng.fa-401939111",
+      "title": "FA Cup: Leeds United v Crystal Palace",
+      "start": "2027-01-09T15:00:00+00:00",
+      "end": "2027-01-09T17:30:00+00:00",
+      "description": "Australia viewing: Australian broadcaster to be confirmed",
+      "location": ""
+    },
+    {
       "uid": "soccer-afc.asian.cup-401872242",
       "title": "AFC Asian Cup: Australia v Singapore",
       "start": "2027-01-09T10:30:00+00:00",
@@ -297,9 +305,9 @@
       "location": ""
     }
   ],
-  "generated_at": "2026-12-10T09:37:54.369038+00:00",
+  "generated_at": "2026-12-11T10:54:36.604206+00:00",
   "coverage": {
-    "IBU biathlon": 6,
+    "IBU biathlon": 5,
     "FIS cross-country World Cup": 10,
     "FIS cross-country World Championships": 0,
     "NHL Pittsburgh": 12,
@@ -320,7 +328,7 @@
     },
     "Men road calendar": 0,
     "Football eng.1": 4,
-    "Football eng.fa": 0,
+    "Football eng.fa": 2,
     "Football eng.league_cup": 0,
     "Football uefa.champions": 0,
     "Football uefa.europa": 0,
