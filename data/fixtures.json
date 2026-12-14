@@ -1,38 +1,6 @@
 {
   "events": [
     {
-      "uid": "ibu-cal-784956905d12766a2308c9df",
-      "title": "Biathlon World Cup: Biathlon Le Grand-Bornand: Women 12.5km Mass Start",
-      "start": "2026-12-13T11:15:00+00:00",
-      "end": "2026-12-13T12:45:00+00:00",
-      "description": "Source: https://biathlonpredictor.eu/calendar/ (third-party schedule). Australian viewing unconfirmed. Duration estimated.",
-      "location": "Le Grand-Bornand"
-    },
-    {
-      "uid": "ibu-cal-f76443c14e84d5ec7a064e1b",
-      "title": "Biathlon World Cup: Biathlon Le Grand-Bornand: Men 15km Mass Start",
-      "start": "2026-12-13T13:45:00+00:00",
-      "end": "2026-12-13T15:15:00+00:00",
-      "description": "Source: https://biathlonpredictor.eu/calendar/ (third-party schedule). Australian viewing unconfirmed. Duration estimated.",
-      "location": "Le Grand-Bornand"
-    },
-    {
-      "uid": "fis-cc-WC-0bc092b8e130ec71267c6fa3",
-      "title": "Cross-country skiing World Cup: Women - Davos (SUI) - Cross-Country World Cup 5km Heat Mass Start Free",
-      "start": "2026-12-13T13:00:00+00:00",
-      "end": "2026-12-13T17:00:00+00:00",
-      "description": "Source: https://www.fis-ski.com/ | Australian broadcaster unconfirmed.",
-      "location": "Davos"
-    },
-    {
-      "uid": "fis-cc-WC-0c84107e701c2fec00a24830",
-      "title": "Cross-country skiing World Cup: Men - Davos (SUI) - Cross-Country World Cup 5km Heat Mass Start Free",
-      "start": "2026-12-13T10:00:00+00:00",
-      "end": "2026-12-13T14:00:00+00:00",
-      "description": "Source: https://www.fis-ski.com/ | Australian broadcaster unconfirmed.",
-      "location": "Davos"
-    },
-    {
       "uid": "nhl-2026020540",
       "title": "NHL: TBL @ PIT",
       "start": "2026-12-16T00:00:00+00:00",
@@ -121,12 +89,12 @@
       "location": ""
     },
     {
-      "uid": "uci-esports-worlds-2026-junior-masters",
-      "title": "UCI Cycling Esports World Championships \u2013 Junior and Masters",
-      "start": "2026-12-12",
-      "end": "2026-12-13",
-      "location": "",
-      "description": "First UCI Junior and Masters Cycling Esports World Championships, 12 December 2026; men's and women's categories. All-day pending official session times. https://www.uci.org/pressrelease/the-uci-and-mywhoosh-launch-the-uci-junior-and-masters-cycling-esports-world-championships/76e7MTjLzQNwGqtSUR3j8h"
+      "uid": "nhl-2026020730",
+      "title": "NHL: COL @ PIT",
+      "start": "2027-01-13T00:00:00+00:00",
+      "end": "2027-01-13T03:00:00+00:00",
+      "description": "Pittsburgh Penguins. Australia: check ESPN via Disney+, Kayo/Foxtel and NHL coverage.",
+      "location": ""
     },
     {
       "uid": "ultra-winter-spine-2027",
@@ -135,14 +103,6 @@
       "end": "2027-01-17",
       "location": "Pennine Way, England and Scotland",
       "description": "Multi-day endurance ultramarathon; all-day event covering published race/event window. Follow official organiser for live tracking and streaming; no scores or results. Source: https://www.thespinerace.com/race/montane-winter-spine/montane-winter-spine-spine/"
-    },
-    {
-      "uid": "soccer-eng.1-401879207",
-      "title": "Premier League: Crystal Palace v Manchester United",
-      "start": "2026-12-13T19:00:00+00:00",
-      "end": "2026-12-13T21:30:00+00:00",
-      "description": "Australia viewing: Stan Sport",
-      "location": ""
     },
     {
       "uid": "soccer-eng.1-401879201",
@@ -165,6 +125,14 @@
       "title": "Premier League: Aston Villa v Leeds United",
       "start": "2026-12-26T12:30:00+00:00",
       "end": "2026-12-26T15:00:00+00:00",
+      "description": "Australia viewing: Stan Sport",
+      "location": ""
+    },
+    {
+      "uid": "soccer-eng.1-401879195",
+      "title": "Premier League: Manchester United v Nottingham Forest",
+      "start": "2026-12-27T16:30:00+00:00",
+      "end": "2026-12-27T19:00:00+00:00",
       "description": "Australia viewing: Stan Sport",
       "location": ""
     },
@@ -209,15 +177,15 @@
       "location": ""
     }
   ],
-  "generated_at": "2026-12-13T09:06:23.495756+00:00",
+  "generated_at": "2026-12-14T09:30:46.792930+00:00",
   "coverage": {
-    "IBU biathlon": 2,
-    "FIS cross-country World Cup": 2,
+    "IBU biathlon": 0,
+    "FIS cross-country World Cup": 0,
     "FIS cross-country World Championships": 0,
-    "NHL Pittsburgh": 11,
+    "NHL Pittsburgh": 12,
     "MLB Cleveland": 0,
     "Hawthorn AFL/AFLW": 0,
-    "UCI cycling championships": 1,
+    "UCI cycling championships": 0,
     "World Marathon Majors": 0,
     "Major athletics": 0,
     "Endurance ultras": 1,
