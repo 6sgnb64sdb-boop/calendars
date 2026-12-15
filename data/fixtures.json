@@ -97,6 +97,22 @@
       "location": ""
     },
     {
+      "uid": "nhl-2026020739",
+      "title": "NHL: PIT @ NYI",
+      "start": "2027-01-14T00:30:00+00:00",
+      "end": "2027-01-14T03:30:00+00:00",
+      "description": "Pittsburgh Penguins. Australia: check ESPN via Disney+, Kayo/Foxtel and NHL coverage.",
+      "location": ""
+    },
+    {
+      "uid": "uci-cyclocross-worlds-2027",
+      "title": "UCI Cyclo-cross World Championships \u2013 Men and Women",
+      "start": "2027-01-29",
+      "end": "2027-02-01",
+      "location": "Ostend, Belgium",
+      "description": "Official UCI championship dates 29\u201331 January 2027. All-day umbrella until individual race sessions verified. https://www.uci.org/competition-hub/2027-uci-cyclo-cross-world-championships/5VLL2BRMbgM6HA3KRXUSyL"
+    },
+    {
       "uid": "ultra-winter-spine-2027",
       "title": "Ultra: Winter Spine Race (268 miles)",
       "start": "2027-01-10",
@@ -139,8 +155,8 @@
     {
       "uid": "soccer-eng.fa-401939111",
       "title": "FA Cup: Leeds United v Crystal Palace",
-      "start": "2027-01-09T15:00:00+00:00",
-      "end": "2027-01-09T17:30:00+00:00",
+      "start": "2027-01-09T17:45:00+00:00",
+      "end": "2027-01-09T20:15:00+00:00",
       "description": "Australia viewing: Australian broadcaster to be confirmed",
       "location": ""
     },
@@ -177,15 +193,15 @@
       "location": ""
     }
   ],
-  "generated_at": "2026-12-14T09:30:46.792930+00:00",
+  "generated_at": "2026-12-15T15:25:00.016201+00:00",
   "coverage": {
     "IBU biathlon": 0,
     "FIS cross-country World Cup": 0,
     "FIS cross-country World Championships": 0,
-    "NHL Pittsburgh": 12,
+    "NHL Pittsburgh": 13,
     "MLB Cleveland": 0,
     "Hawthorn AFL/AFLW": 0,
-    "UCI cycling championships": 0,
+    "UCI cycling championships": 1,
     "World Marathon Majors": 0,
     "Major athletics": 0,
     "Endurance ultras": 1,
