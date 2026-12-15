@@ -1,9 +1,8 @@
 name: Refresh dividend calendar
 
 on:
-  schedule:
-    # 06:15 Australia/Brisbane (UTC+10), every day
-    - cron: "15 20 * * *"
+  # Authoritative dividend updates are maintained by the scheduled ChatGPT
+  # announcement check. Keep this workflow available for manual diagnostics.
   workflow_dispatch:
 
 permissions:
