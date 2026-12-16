@@ -1,14 +1,6 @@
 {
   "events": [
     {
-      "uid": "nhl-2026020540",
-      "title": "NHL: TBL @ PIT",
-      "start": "2026-12-16T00:00:00+00:00",
-      "end": "2026-12-16T03:00:00+00:00",
-      "description": "Pittsburgh Penguins. Australia: check ESPN via Disney+, Kayo/Foxtel and NHL coverage.",
-      "location": ""
-    },
-    {
       "uid": "nhl-2026020554",
       "title": "NHL: LAK @ PIT",
       "start": "2026-12-18T00:00:00+00:00",
@@ -153,6 +145,14 @@
       "location": ""
     },
     {
+      "uid": "soccer-eng.1-401879190",
+      "title": "Premier League: Hull City v Leeds United",
+      "start": "2026-12-29T19:30:00+00:00",
+      "end": "2026-12-29T22:00:00+00:00",
+      "description": "Australia viewing: Stan Sport",
+      "location": ""
+    },
+    {
       "uid": "soccer-eng.fa-401939111",
       "title": "FA Cup: Leeds United v Crystal Palace",
       "start": "2027-01-09T17:45:00+00:00",
@@ -193,12 +193,12 @@
       "location": ""
     }
   ],
-  "generated_at": "2026-12-15T15:25:00.016201+00:00",
+  "generated_at": "2026-12-16T09:30:00.322522+00:00",
   "coverage": {
     "IBU biathlon": 0,
     "FIS cross-country World Cup": 0,
     "FIS cross-country World Championships": 0,
-    "NHL Pittsburgh": 13,
+    "NHL Pittsburgh": 12,
     "MLB Cleveland": 0,
     "Hawthorn AFL/AFLW": 0,
     "UCI cycling championships": 1,
@@ -215,7 +215,7 @@
       "added": 0
     },
     "Men road calendar": 0,
-    "Football eng.1": 4,
+    "Football eng.1": 5,
     "Football eng.fa": 2,
     "Football eng.league_cup": 0,
     "Football uefa.champions": 0,
