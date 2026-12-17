@@ -153,6 +153,14 @@
       "location": ""
     },
     {
+      "uid": "soccer-eng.1-401879188",
+      "title": "Premier League: Manchester United v Sunderland",
+      "start": "2026-12-30T19:30:00+00:00",
+      "end": "2026-12-30T22:00:00+00:00",
+      "description": "Australia viewing: Stan Sport",
+      "location": ""
+    },
+    {
       "uid": "soccer-eng.fa-401939111",
       "title": "FA Cup: Leeds United v Crystal Palace",
       "start": "2027-01-09T17:45:00+00:00",
@@ -193,7 +201,7 @@
       "location": ""
     }
   ],
-  "generated_at": "2026-12-16T09:30:00.322522+00:00",
+  "generated_at": "2026-12-17T01:46:49.338462+00:00",
   "coverage": {
     "IBU biathlon": 0,
     "FIS cross-country World Cup": 0,
@@ -215,7 +223,7 @@
       "added": 0
     },
     "Men road calendar": 0,
-    "Football eng.1": 5,
+    "Football eng.1": 6,
     "Football eng.fa": 2,
     "Football eng.league_cup": 0,
     "Football uefa.champions": 0,
