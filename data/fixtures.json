@@ -1,12 +1,20 @@
 {
   "events": [
     {
-      "uid": "nhl-2026020554",
-      "title": "NHL: LAK @ PIT",
-      "start": "2026-12-18T00:00:00+00:00",
-      "end": "2026-12-18T03:00:00+00:00",
-      "description": "Pittsburgh Penguins. Australia: check ESPN via Disney+, Kayo/Foxtel and NHL coverage.",
-      "location": ""
+      "uid": "fis-cc-WC-ead7674328104c905b8caa33",
+      "title": "Cross-country skiing World Cup: Women - FIS Tour de Ski (FIS) - Cross-Country World Cup Overall Standings",
+      "start": "2027-01-01",
+      "end": "2027-01-02",
+      "location": "FIS Tour de Ski",
+      "description": "Source: https://www.fis-ski.com/ | Australian broadcaster unconfirmed. Date only; individual race times not supplied by feed."
+    },
+    {
+      "uid": "fis-cc-WC-5372370d72ed3965fd4b1d74",
+      "title": "Cross-country skiing World Cup: Men - FIS Tour de Ski (FIS) - Cross-Country World Cup Overall Standings",
+      "start": "2027-01-01",
+      "end": "2027-01-02",
+      "location": "FIS Tour de Ski",
+      "description": "Source: https://www.fis-ski.com/ | Australian broadcaster unconfirmed. Date only; individual race times not supplied by feed."
     },
     {
       "uid": "nhl-2026020563",
@@ -93,6 +101,14 @@
       "title": "NHL: PIT @ NYI",
       "start": "2027-01-14T00:30:00+00:00",
       "end": "2027-01-14T03:30:00+00:00",
+      "description": "Pittsburgh Penguins. Australia: check ESPN via Disney+, Kayo/Foxtel and NHL coverage.",
+      "location": ""
+    },
+    {
+      "uid": "nhl-2026020762",
+      "title": "NHL: PIT @ TOR",
+      "start": "2027-01-17T00:00:00+00:00",
+      "end": "2027-01-17T03:00:00+00:00",
       "description": "Pittsburgh Penguins. Australia: check ESPN via Disney+, Kayo/Foxtel and NHL coverage.",
       "location": ""
     },
@@ -201,10 +217,10 @@
       "location": ""
     }
   ],
-  "generated_at": "2026-12-17T01:46:49.338462+00:00",
+  "generated_at": "2026-12-18T00:34:55.577710+00:00",
   "coverage": {
     "IBU biathlon": 0,
-    "FIS cross-country World Cup": 0,
+    "FIS cross-country World Cup": 2,
     "FIS cross-country World Championships": 0,
     "NHL Pittsburgh": 12,
     "MLB Cleveland": 0,
