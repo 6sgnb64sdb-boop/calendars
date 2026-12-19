@@ -1,6 +1,38 @@
 {
   "events": [
     {
+      "uid": "fis-cc-WC-3201ea3bd10b22162d0846a8",
+      "title": "Cross-country skiing World Cup: Women - Les Rousses (FRA) - Cross-Country Stage World Cup 1.3km Sprint Final Classic",
+      "start": "2027-01-01T01:15:00+00:00",
+      "end": "2027-01-01T05:15:00+00:00",
+      "description": "Source: https://www.fis-ski.com/ | Australian broadcaster unconfirmed.",
+      "location": "Les Rousses"
+    },
+    {
+      "uid": "fis-cc-WC-a775062b932dcbd4e116f52e",
+      "title": "Cross-country skiing World Cup: Men - Les Rousses (FRA) - Cross-Country Stage World Cup 1.3km Sprint Final Classic",
+      "start": "2027-01-01T13:15:00+00:00",
+      "end": "2027-01-01T17:15:00+00:00",
+      "description": "Source: https://www.fis-ski.com/ | Australian broadcaster unconfirmed.",
+      "location": "Les Rousses"
+    },
+    {
+      "uid": "fis-cc-WC-b8ba8d62594e51a0bd6c7db2",
+      "title": "Cross-country skiing World Cup: Men - Les Rousses (FRA) - Cross-Country Stage World Cup 1.3km Sprint Qualification Classic",
+      "start": "2027-01-01T10:45:00+00:00",
+      "end": "2027-01-01T14:45:00+00:00",
+      "description": "Source: https://www.fis-ski.com/ | Australian broadcaster unconfirmed.",
+      "location": "Les Rousses"
+    },
+    {
+      "uid": "fis-cc-WC-4cb3ba0bce92899a65569f1c",
+      "title": "Cross-country skiing World Cup: Women - Les Rousses (FRA) - Cross-Country Stage World Cup 1.3km Sprint Qualification Classic",
+      "start": "2027-01-01T10:45:00+00:00",
+      "end": "2027-01-01T14:45:00+00:00",
+      "description": "Source: https://www.fis-ski.com/ | Australian broadcaster unconfirmed.",
+      "location": "Les Rousses"
+    },
+    {
       "uid": "fis-cc-WC-ead7674328104c905b8caa33",
       "title": "Cross-country skiing World Cup: Women - FIS Tour de Ski (FIS) - Cross-Country World Cup Overall Standings",
       "start": "2027-01-01",
@@ -15,14 +47,6 @@
       "end": "2027-01-02",
       "location": "FIS Tour de Ski",
       "description": "Source: https://www.fis-ski.com/ | Australian broadcaster unconfirmed. Date only; individual race times not supplied by feed."
-    },
-    {
-      "uid": "nhl-2026020563",
-      "title": "NHL: SEA @ PIT",
-      "start": "2026-12-19T00:00:00+00:00",
-      "end": "2026-12-19T03:00:00+00:00",
-      "description": "Pittsburgh Penguins. Australia: check ESPN via Disney+, Kayo/Foxtel and NHL coverage.",
-      "location": ""
     },
     {
       "uid": "nhl-2026020593",
@@ -177,6 +201,14 @@
       "location": ""
     },
     {
+      "uid": "soccer-eng.1-401879182",
+      "title": "Premier League: Leeds United v Everton",
+      "start": "2027-01-01T20:00:00+00:00",
+      "end": "2027-01-01T22:30:00+00:00",
+      "description": "Australia viewing: Stan Sport",
+      "location": ""
+    },
+    {
       "uid": "soccer-eng.fa-401939111",
       "title": "FA Cup: Leeds United v Crystal Palace",
       "start": "2027-01-09T17:45:00+00:00",
@@ -217,12 +249,12 @@
       "location": ""
     }
   ],
-  "generated_at": "2026-12-18T00:34:55.577710+00:00",
+  "generated_at": "2026-12-19T00:29:37.469399+00:00",
   "coverage": {
     "IBU biathlon": 0,
-    "FIS cross-country World Cup": 2,
+    "FIS cross-country World Cup": 6,
     "FIS cross-country World Championships": 0,
-    "NHL Pittsburgh": 12,
+    "NHL Pittsburgh": 11,
     "MLB Cleveland": 0,
     "Hawthorn AFL/AFLW": 0,
     "UCI cycling championships": 1,
@@ -239,7 +271,7 @@
       "added": 0
     },
     "Men road calendar": 0,
-    "Football eng.1": 6,
+    "Football eng.1": 7,
     "Football eng.fa": 2,
     "Football eng.league_cup": 0,
     "Football uefa.champions": 0,
