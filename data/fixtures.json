@@ -1,6 +1,38 @@
 {
   "events": [
     {
+      "uid": "ibu-cal-eec087e9bc6e11e7df69fff3",
+      "title": "Biathlon World Cup: Biathlon Pokljuka: Men 10km Sprint",
+      "start": "2027-01-02T10:25:00+00:00",
+      "end": "2027-01-02T11:55:00+00:00",
+      "description": "Source: https://biathlonpredictor.eu/calendar/ (third-party schedule). Australian viewing unconfirmed. Duration estimated.",
+      "location": "Pokljuka"
+    },
+    {
+      "uid": "ibu-cal-e5aaba5cad5b4f3662745444",
+      "title": "Biathlon World Cup: Biathlon Pokljuka: Women 7.5km Sprint",
+      "start": "2027-01-02T13:10:00+00:00",
+      "end": "2027-01-02T14:40:00+00:00",
+      "description": "Source: https://biathlonpredictor.eu/calendar/ (third-party schedule). Australian viewing unconfirmed. Duration estimated.",
+      "location": "Pokljuka"
+    },
+    {
+      "uid": "fis-cc-WC-44b9cb5cac09add9a144e5fb",
+      "title": "Cross-country skiing World Cup: Men - Les Rousses (FRA) - Cross-Country Stage World Cup 20km Mass Start Classic",
+      "start": "2027-01-02T13:15:00+00:00",
+      "end": "2027-01-02T17:15:00+00:00",
+      "description": "Source: https://www.fis-ski.com/ | Australian broadcaster unconfirmed.",
+      "location": "Les Rousses"
+    },
+    {
+      "uid": "fis-cc-WC-7bd07de4b051b90193c58473",
+      "title": "Cross-country skiing World Cup: Women - Les Rousses (FRA) - Cross-Country Stage World Cup 20km Mass Start Classic",
+      "start": "2027-01-02T09:25:00+00:00",
+      "end": "2027-01-02T13:25:00+00:00",
+      "description": "Source: https://www.fis-ski.com/ | Australian broadcaster unconfirmed.",
+      "location": "Les Rousses"
+    },
+    {
       "uid": "fis-cc-WC-3201ea3bd10b22162d0846a8",
       "title": "Cross-country skiing World Cup: Women - Les Rousses (FRA) - Cross-Country Stage World Cup 1.3km Sprint Final Classic",
       "start": "2027-01-01T01:15:00+00:00",
@@ -137,6 +169,14 @@
       "location": ""
     },
     {
+      "uid": "nhl-2026020780",
+      "title": "NHL: WSH @ PIT",
+      "start": "2027-01-18T21:00:00+00:00",
+      "end": "2027-01-19T00:00:00+00:00",
+      "description": "Pittsburgh Penguins. Australia: check ESPN via Disney+, Kayo/Foxtel and NHL coverage.",
+      "location": ""
+    },
+    {
       "uid": "uci-cyclocross-worlds-2027",
       "title": "UCI Cyclo-cross World Championships \u2013 Men and Women",
       "start": "2027-01-29",
@@ -151,14 +191,6 @@
       "end": "2027-01-17",
       "location": "Pennine Way, England and Scotland",
       "description": "Multi-day endurance ultramarathon; all-day event covering published race/event window. Follow official organiser for live tracking and streaming; no scores or results. Source: https://www.thespinerace.com/race/montane-winter-spine/montane-winter-spine-spine/"
-    },
-    {
-      "uid": "soccer-eng.1-401879201",
-      "title": "Premier League: Leeds United v Fulham",
-      "start": "2026-12-19T15:00:00+00:00",
-      "end": "2026-12-19T17:30:00+00:00",
-      "description": "Australia viewing: Stan Sport",
-      "location": ""
     },
     {
       "uid": "soccer-eng.1-401879204",
@@ -249,12 +281,12 @@
       "location": ""
     }
   ],
-  "generated_at": "2026-12-19T00:29:37.469399+00:00",
+  "generated_at": "2026-12-19T23:52:10.987860+00:00",
   "coverage": {
-    "IBU biathlon": 0,
-    "FIS cross-country World Cup": 6,
+    "IBU biathlon": 2,
+    "FIS cross-country World Cup": 8,
     "FIS cross-country World Championships": 0,
-    "NHL Pittsburgh": 11,
+    "NHL Pittsburgh": 12,
     "MLB Cleveland": 0,
     "Hawthorn AFL/AFLW": 0,
     "UCI cycling championships": 1,
@@ -271,7 +303,7 @@
       "added": 0
     },
     "Men road calendar": 0,
-    "Football eng.1": 7,
+    "Football eng.1": 6,
     "Football eng.fa": 2,
     "Football eng.league_cup": 0,
     "Football uefa.champions": 0,
