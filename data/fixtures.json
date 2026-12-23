@@ -113,12 +113,20 @@
       "description": "Source: https://www.fis-ski.com/ | Australian broadcaster unconfirmed. Date only; individual race times not supplied by feed."
     },
     {
-      "uid": "nhl-2026020593",
-      "title": "NHL: BUF @ PIT",
-      "start": "2026-12-23T00:00:00+00:00",
-      "end": "2026-12-23T03:00:00+00:00",
-      "description": "Pittsburgh Penguins. Australia: check ESPN via Disney+, Kayo/Foxtel and NHL coverage.",
-      "location": ""
+      "uid": "fis-cc-WC-5b1e3178b3c6f4098732a58b",
+      "title": "Cross-country skiing World Cup: Women - Oberstdorf (GER) - Cross-Country Stage World Cup 15km Mass Start Classic",
+      "start": "2027-01-05T14:40:00+00:00",
+      "end": "2027-01-05T18:40:00+00:00",
+      "description": "Source: https://www.fis-ski.com/ | Australian broadcaster unconfirmed.",
+      "location": "Oberstdorf"
+    },
+    {
+      "uid": "fis-cc-WC-15beb3566617731e315e3614",
+      "title": "Cross-country skiing World Cup: Men - Oberstdorf (GER) - Cross-Country Stage World Cup 15km Mass Start Classic",
+      "start": "2027-01-05T12:15:00+00:00",
+      "end": "2027-01-05T16:15:00+00:00",
+      "description": "Source: https://www.fis-ski.com/ | Australian broadcaster unconfirmed.",
+      "location": "Oberstdorf"
     },
     {
       "uid": "nhl-2026020606",
@@ -205,6 +213,14 @@
       "title": "NHL: WSH @ PIT",
       "start": "2027-01-18T21:00:00+00:00",
       "end": "2027-01-19T00:00:00+00:00",
+      "description": "Pittsburgh Penguins. Australia: check ESPN via Disney+, Kayo/Foxtel and NHL coverage.",
+      "location": ""
+    },
+    {
+      "uid": "nhl-2026020803",
+      "title": "NHL: ANA @ PIT",
+      "start": "2027-01-22T00:00:00+00:00",
+      "end": "2027-01-22T03:00:00+00:00",
       "description": "Pittsburgh Penguins. Australia: check ESPN via Disney+, Kayo/Foxtel and NHL coverage.",
       "location": ""
     },
@@ -313,10 +329,10 @@
       "location": ""
     }
   ],
-  "generated_at": "2026-12-22T02:40:41.621816+00:00",
+  "generated_at": "2026-12-23T01:23:59.171486+00:00",
   "coverage": {
     "IBU biathlon": 4,
-    "FIS cross-country World Cup": 10,
+    "FIS cross-country World Cup": 12,
     "FIS cross-country World Championships": 0,
     "NHL Pittsburgh": 12,
     "MLB Cleveland": 0,
