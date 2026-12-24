@@ -33,6 +33,14 @@
       "location": "Pokljuka"
     },
     {
+      "uid": "ibu-cal-764ce0819d29c6a74709a177",
+      "title": "Biathlon World Cup: Biathlon Ruhpolding: Women 4x6km Relay",
+      "start": "2027-01-06T13:15:00+00:00",
+      "end": "2027-01-06T14:45:00+00:00",
+      "description": "Source: https://biathlonpredictor.eu/calendar/ (third-party schedule). Australian viewing unconfirmed. Duration estimated.",
+      "location": "Ruhpolding"
+    },
+    {
       "uid": "fis-cc-WC-3c1db8e3b64dec76da27374d",
       "title": "Cross-country skiing World Cup: Women - Les Rousses (FRA) - Cross-Country Stage World Cup 15km Pursuit Free",
       "start": "2027-01-03T12:20:00+00:00",
@@ -125,6 +133,22 @@
       "title": "Cross-country skiing World Cup: Men - Oberstdorf (GER) - Cross-Country Stage World Cup 15km Mass Start Classic",
       "start": "2027-01-05T12:15:00+00:00",
       "end": "2027-01-05T16:15:00+00:00",
+      "description": "Source: https://www.fis-ski.com/ | Australian broadcaster unconfirmed.",
+      "location": "Oberstdorf"
+    },
+    {
+      "uid": "fis-cc-WC-3452ed39a964858e577b2f66",
+      "title": "Cross-country skiing World Cup: Women - Oberstdorf (GER) - Cross-Country Stage World Cup 5km Heat Mass Start Free",
+      "start": "2027-01-06T12:00:00+00:00",
+      "end": "2027-01-06T16:00:00+00:00",
+      "description": "Source: https://www.fis-ski.com/ | Australian broadcaster unconfirmed.",
+      "location": "Oberstdorf"
+    },
+    {
+      "uid": "fis-cc-WC-53bf4cfcb646a09aa0fb408e",
+      "title": "Cross-country skiing World Cup: Men - Oberstdorf (GER) - Cross-Country Stage World Cup 5km Heat Mass Start Free",
+      "start": "2027-01-06T14:30:00+00:00",
+      "end": "2027-01-06T18:30:00+00:00",
       "description": "Source: https://www.fis-ski.com/ | Australian broadcaster unconfirmed.",
       "location": "Oberstdorf"
     },
@@ -289,6 +313,14 @@
       "location": ""
     },
     {
+      "uid": "soccer-eng.1-401879171",
+      "title": "Premier League: Leeds United v Manchester City",
+      "start": "2027-01-06T20:15:00+00:00",
+      "end": "2027-01-06T22:45:00+00:00",
+      "description": "Australia viewing: Stan Sport",
+      "location": ""
+    },
+    {
       "uid": "soccer-eng.fa-401939111",
       "title": "FA Cup: Leeds United v Crystal Palace",
       "start": "2027-01-09T17:45:00+00:00",
@@ -329,10 +361,10 @@
       "location": ""
     }
   ],
-  "generated_at": "2026-12-23T01:23:59.171486+00:00",
+  "generated_at": "2026-12-24T01:28:51.291975+00:00",
   "coverage": {
-    "IBU biathlon": 4,
-    "FIS cross-country World Cup": 12,
+    "IBU biathlon": 5,
+    "FIS cross-country World Cup": 14,
     "FIS cross-country World Championships": 0,
     "NHL Pittsburgh": 12,
     "MLB Cleveland": 0,
@@ -351,7 +383,7 @@
       "added": 0
     },
     "Men road calendar": 0,
-    "Football eng.1": 6,
+    "Football eng.1": 7,
     "Football eng.fa": 2,
     "Football eng.league_cup": 0,
     "Football uefa.champions": 0,
