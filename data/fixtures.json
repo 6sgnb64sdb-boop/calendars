@@ -41,6 +41,14 @@
       "location": "Ruhpolding"
     },
     {
+      "uid": "ibu-cal-1f1c75b922693af654b8eb43",
+      "title": "Biathlon World Cup: Biathlon Ruhpolding: Men 4x7.5km Relay",
+      "start": "2027-01-07T13:15:00+00:00",
+      "end": "2027-01-07T14:45:00+00:00",
+      "description": "Source: https://biathlonpredictor.eu/calendar/ (third-party schedule). Australian viewing unconfirmed. Duration estimated.",
+      "location": "Ruhpolding"
+    },
+    {
       "uid": "fis-cc-WC-3c1db8e3b64dec76da27374d",
       "title": "Cross-country skiing World Cup: Women - Les Rousses (FRA) - Cross-Country Stage World Cup 15km Pursuit Free",
       "start": "2027-01-03T12:20:00+00:00",
@@ -249,6 +257,14 @@
       "location": ""
     },
     {
+      "uid": "nhl-2026020816",
+      "title": "NHL: VAN @ PIT",
+      "start": "2027-01-24T00:00:00+00:00",
+      "end": "2027-01-24T03:00:00+00:00",
+      "description": "Pittsburgh Penguins. Australia: check ESPN via Disney+, Kayo/Foxtel and NHL coverage.",
+      "location": ""
+    },
+    {
       "uid": "uci-cyclocross-worlds-2027",
       "title": "UCI Cyclo-cross World Championships \u2013 Men and Women",
       "start": "2027-01-29",
@@ -321,6 +337,14 @@
       "location": ""
     },
     {
+      "uid": "soccer-eng.1-401879170",
+      "title": "Premier League: Manchester United v Newcastle United",
+      "start": "2027-01-07T20:00:00+00:00",
+      "end": "2027-01-07T22:30:00+00:00",
+      "description": "Australia viewing: Stan Sport",
+      "location": ""
+    },
+    {
       "uid": "soccer-eng.fa-401939111",
       "title": "FA Cup: Leeds United v Crystal Palace",
       "start": "2027-01-09T17:45:00+00:00",
@@ -361,12 +385,12 @@
       "location": ""
     }
   ],
-  "generated_at": "2026-12-24T01:28:51.291975+00:00",
+  "generated_at": "2026-12-25T01:19:55.741337+00:00",
   "coverage": {
-    "IBU biathlon": 5,
+    "IBU biathlon": 6,
     "FIS cross-country World Cup": 14,
     "FIS cross-country World Championships": 0,
-    "NHL Pittsburgh": 12,
+    "NHL Pittsburgh": 13,
     "MLB Cleveland": 0,
     "Hawthorn AFL/AFLW": 0,
     "UCI cycling championships": 1,
@@ -383,7 +407,7 @@
       "added": 0
     },
     "Men road calendar": 0,
-    "Football eng.1": 7,
+    "Football eng.1": 8,
     "Football eng.fa": 2,
     "Football eng.league_cup": 0,
     "Football uefa.champions": 0,
