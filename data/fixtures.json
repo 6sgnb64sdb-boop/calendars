@@ -49,6 +49,14 @@
       "location": "Ruhpolding"
     },
     {
+      "uid": "ibu-cal-f84ed786f965da19eb343408",
+      "title": "Biathlon World Cup: Biathlon Ruhpolding: Women 7.5km Sprint",
+      "start": "2027-01-08T13:15:00+00:00",
+      "end": "2027-01-08T14:45:00+00:00",
+      "description": "Source: https://biathlonpredictor.eu/calendar/ (third-party schedule). Australian viewing unconfirmed. Duration estimated.",
+      "location": "Ruhpolding"
+    },
+    {
       "uid": "fis-cc-WC-3c1db8e3b64dec76da27374d",
       "title": "Cross-country skiing World Cup: Women - Les Rousses (FRA) - Cross-Country Stage World Cup 15km Pursuit Free",
       "start": "2027-01-03T12:20:00+00:00",
@@ -159,6 +167,22 @@
       "end": "2027-01-06T18:30:00+00:00",
       "description": "Source: https://www.fis-ski.com/ | Australian broadcaster unconfirmed.",
       "location": "Oberstdorf"
+    },
+    {
+      "uid": "fis-cc-WC-ca585a2c22c6e068e54c7b16",
+      "title": "Cross-country skiing World Cup: Men - Val di Fiemme (ITA) - Cross-Country Stage World Cup 15km Skiathlon Classic/Free",
+      "start": "2027-01-08T14:30:00+00:00",
+      "end": "2027-01-08T18:30:00+00:00",
+      "description": "Source: https://www.fis-ski.com/ | Australian broadcaster unconfirmed.",
+      "location": "Val di Fiemme"
+    },
+    {
+      "uid": "fis-cc-WC-04be56e576d83b0bcf33e4dc",
+      "title": "Cross-country skiing World Cup: Women - Val di Fiemme (ITA) - Cross-Country Stage World Cup 15km Skiathlon Classic/Free",
+      "start": "2027-01-08T12:00:00+00:00",
+      "end": "2027-01-08T16:00:00+00:00",
+      "description": "Source: https://www.fis-ski.com/ | Australian broadcaster unconfirmed.",
+      "location": "Val di Fiemme"
     },
     {
       "uid": "nhl-2026020606",
@@ -385,10 +409,10 @@
       "location": ""
     }
   ],
-  "generated_at": "2026-12-25T01:19:55.741337+00:00",
+  "generated_at": "2026-12-26T01:11:23.829855+00:00",
   "coverage": {
-    "IBU biathlon": 6,
-    "FIS cross-country World Cup": 14,
+    "IBU biathlon": 7,
+    "FIS cross-country World Cup": 16,
     "FIS cross-country World Championships": 0,
     "NHL Pittsburgh": 13,
     "MLB Cleveland": 0,
