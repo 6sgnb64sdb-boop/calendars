@@ -57,6 +57,14 @@
       "location": "Ruhpolding"
     },
     {
+      "uid": "ibu-cal-7c04628f58d9777898251ca0",
+      "title": "Biathlon World Cup: Biathlon Ruhpolding: Men 10km Sprint",
+      "start": "2027-01-09T13:30:00+00:00",
+      "end": "2027-01-09T15:00:00+00:00",
+      "description": "Source: https://biathlonpredictor.eu/calendar/ (third-party schedule). Australian viewing unconfirmed. Duration estimated.",
+      "location": "Ruhpolding"
+    },
+    {
       "uid": "fis-cc-WC-3c1db8e3b64dec76da27374d",
       "title": "Cross-country skiing World Cup: Women - Les Rousses (FRA) - Cross-Country Stage World Cup 15km Pursuit Free",
       "start": "2027-01-03T12:20:00+00:00",
@@ -169,6 +177,30 @@
       "location": "Oberstdorf"
     },
     {
+      "uid": "fis-cc-WC-cb3672bfae22955967d41a9e",
+      "title": "Cross-country skiing World Cup: Men - Val di Fiemme (ITA) - Cross-Country Stage World Cup 1.5km Sprint Final Free",
+      "start": "2027-01-09T14:00:00+00:00",
+      "end": "2027-01-09T18:00:00+00:00",
+      "description": "Source: https://www.fis-ski.com/ | Australian broadcaster unconfirmed.",
+      "location": "Val di Fiemme"
+    },
+    {
+      "uid": "fis-cc-WC-6552f189bb84c89f5673f280",
+      "title": "Cross-country skiing World Cup: Women - Val di Fiemme (ITA) - Cross-Country Stage World Cup 1.5km Sprint Qualification Free",
+      "start": "2027-01-09T11:30:00+00:00",
+      "end": "2027-01-09T15:30:00+00:00",
+      "description": "Source: https://www.fis-ski.com/ | Australian broadcaster unconfirmed.",
+      "location": "Val di Fiemme"
+    },
+    {
+      "uid": "fis-cc-WC-dabf7da2ffab4b54370646e4",
+      "title": "Cross-country skiing World Cup: Men - Val di Fiemme (ITA) - Cross-Country Stage World Cup 1.5km Sprint Qualification Free",
+      "start": "2027-01-09T11:30:00+00:00",
+      "end": "2027-01-09T15:30:00+00:00",
+      "description": "Source: https://www.fis-ski.com/ | Australian broadcaster unconfirmed.",
+      "location": "Val di Fiemme"
+    },
+    {
       "uid": "fis-cc-WC-ca585a2c22c6e068e54c7b16",
       "title": "Cross-country skiing World Cup: Men - Val di Fiemme (ITA) - Cross-Country Stage World Cup 15km Skiathlon Classic/Free",
       "start": "2027-01-08T14:30:00+00:00",
@@ -185,12 +217,12 @@
       "location": "Val di Fiemme"
     },
     {
-      "uid": "nhl-2026020606",
-      "title": "NHL: PIT @ CAR",
-      "start": "2026-12-27T00:00:00+00:00",
-      "end": "2026-12-27T03:00:00+00:00",
-      "description": "Pittsburgh Penguins. Australia: check ESPN via Disney+, Kayo/Foxtel and NHL coverage.",
-      "location": ""
+      "uid": "fis-cc-WC-2ff9dbb57ab4c9ad4d2057e8",
+      "title": "Cross-country skiing World Cup: Women - Val di Fiemme (ITA) - Cross-Country Stage World Cup 1.5km Sprint Final Free",
+      "start": "2027-01-09T14:00:00+00:00",
+      "end": "2027-01-09T18:00:00+00:00",
+      "description": "Source: https://www.fis-ski.com/ | Australian broadcaster unconfirmed.",
+      "location": "Val di Fiemme"
     },
     {
       "uid": "nhl-2026020630",
@@ -289,6 +321,14 @@
       "location": ""
     },
     {
+      "uid": "nhl-2026020830",
+      "title": "NHL: PIT @ DET",
+      "start": "2027-01-26T00:00:00+00:00",
+      "end": "2027-01-26T03:00:00+00:00",
+      "description": "Pittsburgh Penguins. Australia: check ESPN via Disney+, Kayo/Foxtel and NHL coverage.",
+      "location": ""
+    },
+    {
       "uid": "uci-cyclocross-worlds-2027",
       "title": "UCI Cyclo-cross World Championships \u2013 Men and Women",
       "start": "2027-01-29",
@@ -303,14 +343,6 @@
       "end": "2027-01-17",
       "location": "Pennine Way, England and Scotland",
       "description": "Multi-day endurance ultramarathon; all-day event covering published race/event window. Follow official organiser for live tracking and streaming; no scores or results. Source: https://www.thespinerace.com/race/montane-winter-spine/montane-winter-spine-spine/"
-    },
-    {
-      "uid": "soccer-eng.1-401878737",
-      "title": "Premier League: Aston Villa v Leeds United",
-      "start": "2026-12-26T12:30:00+00:00",
-      "end": "2026-12-26T15:00:00+00:00",
-      "description": "Australia viewing: Stan Sport",
-      "location": ""
     },
     {
       "uid": "soccer-eng.1-401879195",
@@ -409,10 +441,10 @@
       "location": ""
     }
   ],
-  "generated_at": "2026-12-26T01:11:23.829855+00:00",
+  "generated_at": "2026-12-27T00:48:47.609277+00:00",
   "coverage": {
-    "IBU biathlon": 7,
-    "FIS cross-country World Cup": 16,
+    "IBU biathlon": 8,
+    "FIS cross-country World Cup": 20,
     "FIS cross-country World Championships": 0,
     "NHL Pittsburgh": 13,
     "MLB Cleveland": 0,
@@ -431,7 +463,7 @@
       "added": 0
     },
     "Men road calendar": 0,
-    "Football eng.1": 8,
+    "Football eng.1": 7,
     "Football eng.fa": 2,
     "Football eng.league_cup": 0,
     "Football uefa.champions": 0,
